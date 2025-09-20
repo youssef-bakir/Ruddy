@@ -1,0 +1,118 @@
+body {
+      font-family: Arial, sans-serif;
+    }
+    .navbar {
+      background: #2eb398;
+    }
+    .navbar .nav-link {
+      color: #fff ;
+    }
+    .navbar .btn-join {
+      background: #f06457;
+      color: #fff;
+      margin-left: 10px;
+    }
+
+    .hero {
+      background: url("images/bg.jpg") no-repeat center center/cover;
+      height: 100vh;
+      display: flex;
+      align-items:end;
+      justify-content: center;
+      color: #fff;
+      text-align: center;
+      width: 100%;
+    }
+    .features .col { padding:30px; color:#fff; }
+    .features .col:nth-child(1){ background:#5b9d92; }
+    .features .col:nth-child(2){ background:#f06457; }
+    .features .col:nth-child(3){ background:#8ac6c2; }
+    .features .col:nth-child(4){ background:#aacfcf; }
+    .features .col:nth-child(5){ background:#5b9d92; }
+    
+    .services .col {
+      padding: 30px;
+    }
+    .services i {
+      font-size: 40px;
+      color: #f06457;
+      margin-bottom: 15px;
+    }
+    .services h5 {
+      color: #f06457;
+      font-size: 25px;
+      font-weight: bold;
+    }
+
+    .about .green { background: #2eb398;     
+        padding: 20px;
+      color: #fff;}
+    .about .orange { background: #f06457;       padding: 20px;
+      color: #fff;}
+
+    .process{
+      background-image: url('images/process-bg.jpg');
+    }
+    .process .col {
+      padding: 90px;
+      color: #fff;
+      text-align: center;
+      font-size: 30px;
+    }
+    .process .step1 {background: url(images/p-bg1.jpg) no-repeat center / cover;}
+    .process .step2 {background: url(images/p-bg2.jpg) no-repeat center / cover;}
+    .process .step3 {background: url(images/p-bg3.jpg) no-repeat center / cover;}
+    .process .step4 {background: url(images/p-bg4.jpg) no-repeat center / cover;}
+
+    .blog img {
+      width: 100%;
+      height: auto;
+    }
+    .blog .card {
+      border: none;
+    }
+    .portfolio img {
+      width: 100%;
+      height: auto;
+    }
+    .cta {
+      background: #f06457;
+      color: #fff;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .team {
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .team img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      margin-bottom: 15px;
+    }
+    .info{
+      background: #f06457;
+      color: #fff;
+      text-align: center;
+
+      font-size: large;
+      padding-top: 80px;
+      
+    }
+    .footer {
+      background: #333;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    .footer .right {
+      text-align: left;
+    }
+    .custom-row {
+      height: 100vh; 
+    }
+    .card {
+      border-radius: 15px;
+      overflow: hidden;
+    }
